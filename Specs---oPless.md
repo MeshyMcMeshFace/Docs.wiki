@@ -40,6 +40,12 @@ IP address assignment is unknown at the moment.
 
 ### Software 
 
-TBD
+* Direct chat (private)
+* Group chat (private)
+* Local area broadcast (public)
+* GPS sharing
+* Applications over higher bandwidth connections (say a WiFi mesh)
+* Bootstrap features for aforementioned Applications (WiFi mesh discovery)
+
 
 
