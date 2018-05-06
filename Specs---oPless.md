@@ -26,6 +26,7 @@ Why not use this?
 
 ### Networking
 
+#### (I)
 Currently the thought is that 6lowpan might be a suitable protocol.
 However this is based on a lower MAC layer that we would need to emulate.
 
@@ -36,7 +37,9 @@ This is a directed acyclic graph that does not require the router to hold any of
 
 IP address assignment is unknown at the moment.
 
+#### (II)
 
+Alternative Custom Style
 
 ### Software 
 
