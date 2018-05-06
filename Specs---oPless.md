@@ -41,7 +41,7 @@ IP address assignment is unknown at the moment.
 
 Discovery and manual routing.
 
-| MAGIC | PROTOCOL | SIZE | ADDRESSING | DATA TO SEND | CHECKSUM | NOTES |
+| MAGIC | PROTO | SIZE | ADDRESSING | DATA | CRC32 | NOTES |
 |-------|----------|------|------------|------|----------|-------|
 | 'M' '0' | 'A'    | uint8 | SrcId , BcastId | Public Key + id signed | CRC32 | Announce Message |
 | 'M' '0' | 'W'    | uint8 | SrcId , BcastId | /no data/ | CRC32 | Want Message |
