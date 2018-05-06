@@ -26,7 +26,7 @@ Why not use this?
 
 ### Networking
 
-#### (I)
+#### 6lowpan (I)
 Currently the thought is that 6lowpan might be a suitable protocol.
 However this is based on a lower MAC layer that we would need to emulate.
 
@@ -37,9 +37,19 @@ This is a directed acyclic graph that does not require the router to hold any of
 
 IP address assignment is unknown at the moment.
 
-#### (II)
+#### Alternative Custom Protocol (II)
 
-Alternative Custom Style
+Discovery and manual routing.
+
+| MAGIC | PROTOCOL | SIZE | ADDRESSING | DATA | CHECKSUM | NOTES |
+|-------|----------|------|------------|------|----------|-------|
+| 'M' '0' | 'A'    | uint8 | SrcId , BcastId | Public Key + id signed | CRC32 | Announce Message |
+| 'M' '0' | 'W'    | uint8 | SrcId , BcastId | /no data/ | CRC32 | Want Message |
+| 'M' '0' | 'H'    | uint8 | SrcId , RecipientId | Public Key + id signed | CRC32 | Have Message |
+| 'M' '0' | 'S'    | uint8 | SrcId , DestId | <data-to-send> | CRC32 | SEND Message |
+| 'M' '0' | 'R'    | uint8 | SrcId , RelayId | DestId <data-to-send> | CRC32 | Relay Message - Fragmented messages a problem |
+
+
 
 ### Software 
 
