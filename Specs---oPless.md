@@ -46,8 +46,8 @@ Discovery and manual routing.
 | 'M' '0' | 'A'    | uint8 | SrcId , BcastId | Public Key + id signed | CRC32 | Announce Message |
 | 'M' '0' | 'W'    | uint8 | SrcId , BcastId | /no data/ | CRC32 | Want Message |
 | 'M' '0' | 'H'    | uint8 | SrcId , RecipientId | Public Key + id signed | CRC32 | Have Message |
-| 'M' '0' | 'S'    | uint8 | SrcId , DestId | <data-to-send> | CRC32 | SEND Message |
-| 'M' '0' | 'R'    | uint8 | SrcId , RelayId | DestId <data-to-send> | CRC32 | Relay Message - Fragmented messages a problem |
+| 'M' '0' | 'S'    | uint8 | SrcId , DestId | data-to-send | CRC32 | SEND Message |
+| 'M' '0' | 'R'    | uint8 | SrcId , RelayId | DestId data-to-send | CRC32 | Relay Message - Fragmented messages a problem |
 
 
 
